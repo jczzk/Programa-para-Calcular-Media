@@ -1,1 +1,2 @@
-# Programa para calcular médias escolares e etc.
+# Programa Média!
+Programa feito para calcular médias escolares entre outras.
